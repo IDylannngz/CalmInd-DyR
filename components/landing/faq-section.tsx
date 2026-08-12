@@ -11,7 +11,7 @@ const faqs = [
   },
   {
     question: "¿Cuánto dura cada sesión?",
-    answer: "Las sesiones individuales tienen una duración de 50 minutos, mientras que las sesiones de pareja o familia duran 60 minutos. Este tiempo está diseñado para permitir un trabajo profundo sin generar fatiga.",
+    answer: "Cada sesión tiene una duración de 50 minutos, tanto en la modalidad presencial como virtual. Este tiempo está diseñado para permitir un trabajo profundo sin generar fatiga.",
   },
   {
     question: "¿Con qué frecuencia son las sesiones?",
@@ -19,7 +19,7 @@ const faqs = [
   },
   {
     question: "¿Las sesiones online son igual de efectivas?",
-    answer: "Sí, numerosos estudios demuestran que la terapia online es tan efectiva como la presencial para la mayoría de los motivos de consulta. Lo importante es contar con un espacio privado, buena conexión a internet y disposición para el trabajo terapéutico.",
+    answer: "Sí, numerosos estudios demuestran que la terapia virtual es tan efectiva como la presencial para la mayoría de los motivos de consulta. Lo importante es contar con un espacio privado, buena conexión a internet y disposición para el trabajo terapéutico.",
   },
   {
     question: "¿Cuánto tiempo dura un tratamiento?",

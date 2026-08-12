@@ -23,21 +23,21 @@ export function HeroSection() {
           <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 rounded-full mb-8 animate-fade-in">
             <Sparkles className="w-4 h-4 text-primary" />
             <span className="text-sm font-medium text-primary">
-              Atención presencial y online
+              Atención presencial y virtual en Pilar
             </span>
           </div>
 
           {/* Main Heading */}
           <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-medium text-foreground leading-tight mb-6 animate-fade-in [animation-delay:100ms]">
-            <span className="text-balance">Tu bienestar emocional</span>
+            <span className="text-balance">Un espacio para vos,</span>
             <br />
-            <span className="text-primary">comienza hoy</span>
+            <span className="text-primary">a tu tiempo</span>
           </h1>
 
           {/* Subtitle */}
           <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10 leading-relaxed animate-fade-in [animation-delay:200ms] text-pretty">
-            Acompañamiento profesional y personalizado para ayudarte a superar 
-            obstáculos, gestionar tus emociones y alcanzar una vida más plena.
+            Empezar un proceso terapéutico puede ser el primer paso para comprender 
+            lo que estás viviendo y encontrar nuevas herramientas para afrontarlo.
           </p>
 
           {/* CTA Buttons */}
@@ -66,18 +66,18 @@ export function HeroSection() {
           <div className="mt-16 pt-8 border-t border-border/50 animate-fade-in [animation-delay:400ms]">
             <div className="flex flex-wrap items-center justify-center gap-8 text-muted-foreground">
               <div className="flex flex-col items-center">
-                <span className="text-3xl font-serif font-semibold text-foreground">+10</span>
+                <span className="text-3xl font-serif font-semibold text-foreground">+6</span>
                 <span className="text-sm">Años de experiencia</span>
               </div>
               <div className="w-px h-12 bg-border hidden sm:block" />
               <div className="flex flex-col items-center">
-                <span className="text-3xl font-serif font-semibold text-foreground">+500</span>
-                <span className="text-sm">Pacientes atendidos</span>
+                <span className="text-3xl font-serif font-semibold text-foreground">50 min</span>
+                <span className="text-sm">Duración de sesión</span>
               </div>
               <div className="w-px h-12 bg-border hidden sm:block" />
               <div className="flex flex-col items-center">
-                <span className="text-3xl font-serif font-semibold text-foreground">MN 45678</span>
-                <span className="text-sm">Matrícula Nacional</span>
+                <span className="text-3xl font-serif font-semibold text-foreground">MP 98.421</span>
+                <span className="text-sm">Matrícula Provincial</span>
               </div>
             </div>
           </div>

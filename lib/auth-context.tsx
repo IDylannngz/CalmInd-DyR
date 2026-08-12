@@ -26,7 +26,7 @@ const AuthContext = createContext<AuthContextType | undefined>(undefined)
 const MOCK_USERS: (User & { password: string })[] = [
   {
     id: "admin-1",
-    name: "Dra. María González",
+    name: "Lic. Valentina Ríos",
     email: "admin@consultorio.com",
     password: "admin123",
     role: "admin",

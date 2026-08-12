@@ -6,22 +6,22 @@ const credentials = [
   {
     icon: GraduationCap,
     title: "Licenciada en Psicología",
-    description: "Universidad de Buenos Aires (UBA)",
+    description: "Matrícula Provincial MP 98.421",
   },
   {
     icon: Award,
-    title: "Especialista en Terapia Cognitivo-Conductual",
-    description: "Certificación Internacional",
+    title: "Orientación clínica",
+    description: "Adolescentes y adultos",
   },
   {
     icon: BookOpen,
-    title: "Posgrado en Psicoterapia",
-    description: "Universidad Nacional de La Plata",
+    title: "6 años de experiencia",
+    description: "Acompañamiento terapéutico",
   },
   {
     icon: Heart,
-    title: "Formación en Mindfulness",
-    description: "Centro de Estudios Contemplativos",
+    title: "Atención presencial y virtual",
+    description: "Pilar, Buenos Aires",
   },
 ]
 
@@ -35,7 +35,7 @@ export function AboutSection() {
             <div className="relative aspect-[4/5] rounded-2xl overflow-hidden bg-muted">
               <img
                 src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=800&auto=format&fit=crop"
-                alt="Dra. María González - Psicóloga Clínica"
+                alt="Lic. Valentina Ríos - Psicóloga Clínica"
                 className="w-full h-full object-cover"
               />
               {/* Decorative frame */}
@@ -44,7 +44,7 @@ export function AboutSection() {
             
             {/* Floating card */}
             <div className="absolute -bottom-6 -right-6 bg-background p-6 rounded-xl shadow-xl border border-border max-w-[200px]">
-              <p className="font-serif text-4xl font-semibold text-primary mb-1">+10</p>
+              <p className="font-serif text-4xl font-semibold text-primary mb-1">+6</p>
               <p className="text-sm text-muted-foreground">Años de experiencia profesional</p>
             </div>
           </div>
@@ -59,21 +59,21 @@ export function AboutSection() {
             </h2>
             <div className="space-y-4 text-muted-foreground leading-relaxed">
               <p>
-                Soy María González, psicóloga clínica con más de 10 años de experiencia 
-                acompañando a personas en su camino hacia el bienestar emocional. Mi 
-                enfoque integra diversas corrientes terapéuticas para ofrecer un 
-                tratamiento personalizado a cada paciente.
+                Soy Valentina Ríos, Licenciada en Psicología orientada al 
+                acompañamiento de adolescentes y adultos. Mi enfoque busca generar 
+                un espacio de confianza donde cada persona pueda expresarse libremente 
+                y trabajar sobre las situaciones que afectan su bienestar emocional.
               </p>
               <p>
-                Creo firmemente que cada persona tiene dentro de sí los recursos 
-                necesarios para superar sus dificultades. Mi rol es acompañarte, 
-                guiarte y brindarte las herramientas que necesitas para alcanzar 
-                tus objetivos terapéuticos.
+                Tengo un trato cercano y profesional, adaptando el proceso terapéutico 
+                a las necesidades de cada paciente. Creo que cada persona tiene dentro 
+                de sí los recursos necesarios para afrontar sus dificultades, y mi rol 
+                es acompañarte y brindarte nuevas herramientas.
               </p>
               <p>
-                Trabajo con adolescentes y adultos, ofreciendo un espacio seguro, 
-                confidencial y libre de juicios donde podrás explorar tus emociones 
-                y encontrar nuevas perspectivas.
+                Atiendo en mi consultorio de Pilar, Buenos Aires, y también de forma 
+                virtual, ofreciendo un espacio seguro, confidencial y libre de juicios 
+                donde puedas explorar tus emociones y encontrar nuevas perspectivas.
               </p>
             </div>
 

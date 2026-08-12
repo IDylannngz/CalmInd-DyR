@@ -32,20 +32,20 @@ export function Footer() {
           <div className="lg:col-span-2">
             <Link href="/" className="flex items-center gap-2 mb-4">
               <div className="w-10 h-10 rounded-full bg-primary flex items-center justify-center">
-                <span className="font-serif text-primary-foreground text-xl font-semibold">M</span>
+                <span className="font-serif text-primary-foreground text-xl font-semibold">V</span>
               </div>
               <div>
                 <span className="font-serif text-lg font-medium text-background">
-                  Dra. María González
+                  Lic. Valentina Ríos
                 </span>
                 <span className="block text-xs text-background/60 -mt-0.5">
-                  Psicóloga Clínica | MN 45678
+                  Psicóloga Clínica | MP 98.421
                 </span>
               </div>
             </Link>
             <p className="text-background/70 text-sm leading-relaxed max-w-md mb-6">
               Acompañamiento profesional y personalizado para tu bienestar emocional. 
-              Más de 10 años de experiencia ayudando a personas a alcanzar una vida más plena.
+              Atención psicológica presencial y virtual en Pilar, Buenos Aires.
             </p>
             <div className="flex items-center gap-3">
               {socialLinks.map((social) => (
@@ -84,10 +84,10 @@ export function Footer() {
           <div>
             <h4 className="font-medium text-background mb-4">Contacto</h4>
             <ul className="space-y-3 text-sm text-background/70">
-              <li>Av. Corrientes 1234, Piso 5</li>
-              <li>CABA, Buenos Aires</li>
-              <li>+54 11 1234-5678</li>
-              <li>contacto@dramariagonzalez.com</li>
+              <li>Av. Tomás Márquez 1450</li>
+              <li>Pilar, Buenos Aires</li>
+              <li>0230 455-7281</li>
+              <li>contacto@valentinariospsicologia.com</li>
             </ul>
           </div>
         </div>
@@ -95,7 +95,7 @@ export function Footer() {
         {/* Bottom */}
         <div className="pt-8 border-t border-background/10 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-sm text-background/50">
-            © {new Date().getFullYear()} Dra. María González. Todos los derechos reservados.
+            © {new Date().getFullYear()} Lic. Valentina Ríos. Todos los derechos reservados.
           </p>
           <div className="flex items-center gap-6">
             {footerLinks.legal.map((link) => (
