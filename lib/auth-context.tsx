@@ -24,6 +24,7 @@ interface AuthContextType {
 
 const AuthContext = createContext<AuthContextType | undefined>(undefined)
 const ADMIN_EMAIL = "dgnzalez41@gmail.com"
+const ADMIN_UID = "qjVWIguqkiaOZ1eSMRJ021sds683"
 
 function friendlyError(error: unknown) {
   const code = error instanceof Error ? error.message : ""
@@ -39,7 +40,7 @@ async function toAppUser(firebaseUser: FirebaseUser): Promise<User> {
   const profileRef = doc(firestore, "users", firebaseUser.uid)
   const profile = await getDoc(profileRef)
   const data = profile.data()
-  const role = firebaseUser.email?.toLowerCase() === ADMIN_EMAIL ? "admin" : (data?.role === "admin" ? "admin" : "user")
+  const role = firebaseUser.uid === ADMIN_UID || firebaseUser.email?.toLowerCase() === ADMIN_EMAIL ? "admin" : (data?.role === "admin" ? "admin" : "user")
   if (!profile.exists()) {
     await setDoc(profileRef, { name: firebaseUser.displayName || "Paciente", email: firebaseUser.email, role, createdAt: serverTimestamp() })
   }
