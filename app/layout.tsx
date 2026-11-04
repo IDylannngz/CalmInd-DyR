@@ -18,18 +18,18 @@ const fraunces = Fraunces({
 })
 
 export const metadata: Metadata = {
-  title: 'Lic. Valentina Ríos | Psicóloga Clínica en Pilar',
-  description: 'Consultorio de psicología clínica en Pilar, Buenos Aires. Atención presencial y virtual para adolescentes y adultos. Reservá tu turno online y comenzá tu proceso terapéutico.',
+  title: 'CalmInd Psicología | Encontrá tu equilibrio',
+  description: 'Portal de CalmInd Psicología: reservá turnos, consultá tu agenda y encontrá un espacio profesional, humano y confidencial.',
   keywords: ['psicóloga', 'psicología clínica', 'terapia', 'salud mental', 'bienestar emocional', 'turnos online', 'Pilar', 'Buenos Aires'],
   openGraph: {
-    title: 'Lic. Valentina Ríos | Psicóloga Clínica en Pilar',
-    description: 'Un espacio para vos, a tu tiempo. Atención psicológica presencial y virtual en Pilar, Buenos Aires.',
+    title: 'CalmInd Psicología | Encontrá tu equilibrio',
+    description: 'Un espacio profesional, humano y confidencial para acompañarte en cada etapa.',
     type: 'website',
   },
 }
 
 export const viewport = {
-  themeColor: '#8fa88a',
+  themeColor: '#8ABBC5',
   width: 'device-width',
   initialScale: 1,
 }
