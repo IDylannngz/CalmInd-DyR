@@ -91,10 +91,10 @@ export default function DashboardPage() {
           <div className="flex items-center justify-between">
             <Link href="/" className="flex items-center gap-2">
               <div className="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center">
-                <span className="font-serif text-primary text-lg font-semibold">M</span>
+                <span className="font-serif text-primary text-lg font-semibold">V</span>
               </div>
               <span className="font-serif text-foreground font-medium hidden sm:inline">
-                Dra. María González
+                Lic. Valentina Ríos
               </span>
             </Link>
             <div className="flex items-center gap-3">
@@ -370,7 +370,7 @@ export default function DashboardPage() {
               </CardHeader>
               <CardContent className="space-y-3">
                 <a
-                  href="https://wa.me/5411123456789"
+                  href="https://wa.me/5491155552847"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center justify-center gap-2 w-full p-3 bg-[#25D366]/10 hover:bg-[#25D366]/20 border border-[#25D366]/30 rounded-lg transition-colors text-[#25D366] font-medium text-sm"
@@ -378,7 +378,7 @@ export default function DashboardPage() {
                   WhatsApp
                 </a>
                 <a
-                  href="mailto:contacto@dramariagonzalez.com"
+                  href="mailto:contacto@valentinariospsicologia.com"
                   className="flex items-center justify-center gap-2 w-full p-3 bg-muted hover:bg-muted/80 border border-border rounded-lg transition-colors text-foreground font-medium text-sm"
                 >
                   Email

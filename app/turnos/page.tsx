@@ -24,10 +24,10 @@ export default function TurnosPage() {
                 </Link>
                 <Link href="/" className="flex items-center gap-2">
                   <div className="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center">
-                    <span className="font-serif text-primary text-lg font-semibold">M</span>
+                    <span className="font-serif text-primary text-lg font-semibold">V</span>
                   </div>
                   <span className="font-serif text-foreground font-medium hidden sm:inline">
-                    Dra. María González
+                    Lic. Valentina Ríos
                   </span>
                 </Link>
               </div>

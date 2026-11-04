@@ -16,44 +16,44 @@ const services = [
   {
     icon: User,
     title: "Terapia Individual",
-    description: "Espacio personalizado para trabajar en tus objetivos personales, superar obstáculos y desarrollar herramientas para el día a día.",
+    description: "Espacio personalizado para trabajar en tus objetivos, comprender lo que estás viviendo y desarrollar herramientas para el día a día.",
     duration: "50 min",
-    modality: "Presencial / Online",
-  },
-  {
-    icon: Users,
-    title: "Terapia de Pareja",
-    description: "Mejora la comunicación, resuelve conflictos y fortalece el vínculo con tu pareja en un espacio seguro y neutral.",
-    duration: "60 min",
-    modality: "Presencial / Online",
-  },
-  {
-    icon: Heart,
-    title: "Terapia Familiar",
-    description: "Trabaja en la dinámica familiar, mejora las relaciones y encuentra soluciones conjuntas a los desafíos del hogar.",
-    duration: "60 min",
-    modality: "Presencial",
+    modality: "Presencial / Virtual",
   },
   {
     icon: Brain,
     title: "Ansiedad y Estrés",
-    description: "Aprende técnicas efectivas para manejar la ansiedad, reducir el estrés y recuperar la calma en tu vida cotidiana.",
+    description: "Aprendé técnicas efectivas para manejar la ansiedad, reducir el estrés y recuperar la calma en tu vida cotidiana.",
     duration: "50 min",
-    modality: "Presencial / Online",
+    modality: "Presencial / Virtual",
   },
   {
     icon: Sparkles,
-    title: "Desarrollo Personal",
-    description: "Descubre tu potencial, trabaja en tu autoestima y desarrolla habilidades para alcanzar tus metas personales y profesionales.",
+    title: "Autoestima y Emociones",
+    description: "Trabajá en tu autoestima y en el manejo de tus emociones para relacionarte de una forma más sana con vos y con los demás.",
     duration: "50 min",
-    modality: "Presencial / Online",
+    modality: "Presencial / Virtual",
+  },
+  {
+    icon: Heart,
+    title: "Problemas Familiares y Vínculos",
+    description: "Abordá dificultades en tus relaciones y en la dinámica familiar en un espacio de escucha y acompañamiento.",
+    duration: "50 min",
+    modality: "Presencial / Virtual",
   },
   {
     icon: Users,
-    title: "Orientación Vocacional",
-    description: "Acompañamiento en el proceso de elección de carrera o cambio profesional para adolescentes y adultos.",
-    duration: "45 min",
-    modality: "Presencial / Online",
+    title: "Adolescentes",
+    description: "Acompañamiento a adolescentes en un ámbito de confianza, adaptado a cada etapa y a sus necesidades particulares.",
+    duration: "50 min",
+    modality: "Presencial / Virtual",
+  },
+  {
+    icon: Sparkles,
+    title: "Cambios y Crisis Personales",
+    description: "Orientación y acompañamiento en cambios importantes y crisis personales, para encontrar nuevas perspectivas y recursos.",
+    duration: "50 min",
+    modality: "Presencial / Virtual",
   },
 ]
 
@@ -103,7 +103,7 @@ export function ServicesSection() {
                     {service.duration}
                   </div>
                   <div className="flex items-center gap-1.5 text-xs text-muted-foreground">
-                    {service.modality.includes("Online") ? (
+                    {service.modality.includes("Virtual") ? (
                       <Video className="w-3.5 h-3.5" />
                     ) : (
                       <MapPin className="w-3.5 h-3.5" />

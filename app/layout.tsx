@@ -1,35 +1,35 @@
 import type { Metadata } from 'next'
-import { Poppins, Playfair_Display } from 'next/font/google'
+import { Nunito, Fraunces } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
 
-const poppins = Poppins({ 
+const nunito = Nunito({ 
   subsets: ['latin'],
   weight: ['300', '400', '500', '600', '700'],
-  variable: '--font-poppins',
+  variable: '--font-nunito',
   display: 'swap',
 })
 
-const playfair = Playfair_Display({ 
+const fraunces = Fraunces({ 
   subsets: ['latin'],
   weight: ['400', '500', '600', '700'],
-  variable: '--font-playfair',
+  variable: '--font-fraunces',
   display: 'swap',
 })
 
 export const metadata: Metadata = {
-  title: 'Dra. María González | Psicóloga Clínica',
-  description: 'Consultorio de psicología especializado en terapia individual, de pareja y familiar. Reserva tu turno online y comienza tu camino hacia el bienestar emocional.',
-  keywords: ['psicóloga', 'terapia', 'salud mental', 'bienestar emocional', 'turnos online'],
+  title: 'CalmInd Psicología | Encontrá tu equilibrio',
+  description: 'Portal de CalmInd Psicología: reservá turnos, consultá tu agenda y encontrá un espacio profesional, humano y confidencial.',
+  keywords: ['psicóloga', 'psicología clínica', 'terapia', 'salud mental', 'bienestar emocional', 'turnos online', 'Pilar', 'Buenos Aires'],
   openGraph: {
-    title: 'Dra. María González | Psicóloga Clínica',
-    description: 'Tu bienestar emocional comienza hoy. Reserva tu turno online.',
+    title: 'CalmInd Psicología | Encontrá tu equilibrio',
+    description: 'Un espacio profesional, humano y confidencial para acompañarte en cada etapa.',
     type: 'website',
   },
 }
 
 export const viewport = {
-  themeColor: '#8fa88a',
+  themeColor: '#8ABBC5',
   width: 'device-width',
   initialScale: 1,
 }
@@ -40,7 +40,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="es" className={`${poppins.variable} ${playfair.variable} bg-background`}>
+    <html lang="es" className={`${nunito.variable} ${fraunces.variable} bg-background`}>
       <body className="font-sans antialiased">
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}

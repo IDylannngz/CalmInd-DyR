@@ -9,33 +9,21 @@
 */
 
 :root {
-  /* Fondo principal - beige cálido suave */
-  --background: oklch(0.97 0.008 85);
-  --foreground: oklch(0.25 0.02 250);
-  
-  /* Cards - blanco hueso suave */
-  --card: oklch(0.99 0.005 90);
-  --card-foreground: oklch(0.25 0.02 250);
-  
-  /* Popover */
-  --popover: oklch(0.99 0.005 90);
-  --popover-foreground: oklch(0.25 0.02 250);
-  
-  /* Primary - verde salvia suave */
-  --primary: oklch(0.55 0.08 145);
-  --primary-foreground: oklch(0.99 0.005 90);
-  
-  /* Secondary - celeste pastel suave */
-  --secondary: oklch(0.92 0.025 210);
-  --secondary-foreground: oklch(0.35 0.03 250);
-  
-  /* Muted - gris beige suave */
-  --muted: oklch(0.94 0.01 80);
-  --muted-foreground: oklch(0.45 0.02 250);
-  
-  /* Accent - verde salvia más claro */
-  --accent: oklch(0.88 0.05 145);
-  --accent-foreground: oklch(0.35 0.04 145);
+  /* CalmInd: celeste pizarra, lavanda y blanco neblina */
+  --background: oklch(0.985 0.008 220);
+  --foreground: oklch(0.29 0.025 245);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.29 0.025 245);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.29 0.025 245);
+  --primary: oklch(0.68 0.075 225);
+  --primary-foreground: oklch(0.98 0.01 220);
+  --secondary: oklch(0.89 0.045 300);
+  --secondary-foreground: oklch(0.32 0.03 260);
+  --muted: oklch(0.95 0.012 220);
+  --muted-foreground: oklch(0.48 0.025 245);
+  --accent: oklch(0.91 0.04 300);
+  --accent-foreground: oklch(0.35 0.04 280);
   
   /* Destructive - rojo rosado suave */
   --destructive: oklch(0.6 0.15 20);
@@ -102,8 +90,8 @@
 }
 
 @theme inline {
-  --font-sans: 'Poppins', 'Poppins Fallback', system-ui, sans-serif;
-  --font-serif: 'Playfair Display', 'Playfair Display Fallback', Georgia, serif;
+  --font-sans: 'Nunito', 'Nunito Fallback', system-ui, sans-serif;
+  --font-serif: 'Fraunces', 'Fraunces Fallback', Georgia, serif;
   --font-mono: 'Geist Mono', 'Geist Mono Fallback', monospace;
   --color-background: var(--background);
   --color-foreground: var(--foreground);

@@ -10,26 +10,26 @@ const contactInfo = [
   {
     icon: MapPin,
     title: "Dirección",
-    content: "Av. Corrientes 1234, Piso 5, Of. B",
-    subContent: "CABA, Buenos Aires",
+    content: "Av. Tomás Márquez 1450",
+    subContent: "Pilar, Buenos Aires",
   },
   {
     icon: Phone,
     title: "Teléfono",
-    content: "+54 11 1234-5678",
-    subContent: "Lunes a Viernes",
+    content: "0230 455-7281",
+    subContent: "WhatsApp: +54 9 11 5555-2847",
   },
   {
     icon: Mail,
     title: "Email",
-    content: "contacto@dramariagonzalez.com",
+    content: "contacto@valentinariospsicologia.com",
     subContent: "Respuesta en 24hs",
   },
   {
     icon: Clock,
     title: "Horarios",
-    content: "Lunes a Viernes: 9:00 - 20:00",
-    subContent: "Sábados: 9:00 - 14:00",
+    content: "Lunes a Jueves: 9:00 - 19:00",
+    subContent: "Viernes: 9:00 - 17:00",
   },
 ]
 
@@ -98,7 +98,7 @@ export function ContactSection() {
 
             {/* WhatsApp CTA */}
             <a
-              href="https://wa.me/5411123456789?text=Hola,%20me%20gustaría%20consultar%20sobre%20turnos"
+              href="https://wa.me/5491155552847?text=Hola,%20me%20gustaría%20consultar%20sobre%20turnos"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-3 w-full p-4 bg-[#25D366]/10 hover:bg-[#25D366]/20 border border-[#25D366]/30 rounded-xl transition-colors group"
@@ -112,7 +112,7 @@ export function ContactSection() {
             {/* Map placeholder */}
             <div className="mt-8 aspect-video bg-muted rounded-xl overflow-hidden">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3284.016895!2d-58.38375!3d-34.60373!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccacb4c0e5c3f%3A0x4c27b8db7a7e5f!2sAv.%20Corrientes%201234%2C%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1234567890"
+                src="https://www.google.com/maps?q=Pilar,+Buenos+Aires,+Argentina&output=embed"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
@@ -185,7 +185,7 @@ export function ContactSection() {
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                       className="mt-1.5"
-                      placeholder="+54 11 1234-5678"
+                      placeholder="+54 9 11 5555-2847"
                     />
                   </div>
                 </div>

@@ -15,7 +15,7 @@ const benefits = [
   },
   {
     icon: MessageSquare,
-    title: "Atención Online",
+    title: "Atención Virtual",
     description: "Sesiones por videollamada con la misma calidad y calidez que las presenciales, desde donde estés.",
   },
   {

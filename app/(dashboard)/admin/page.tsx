@@ -137,11 +137,11 @@ export default function AdminPage() {
           {/* Logo */}
           <div className="flex items-center gap-3 px-6 py-5 border-b border-border">
             <div className="w-10 h-10 rounded-full bg-primary flex items-center justify-center">
-              <span className="font-serif text-primary-foreground text-xl font-semibold">M</span>
+              <span className="font-serif text-primary-foreground text-xl font-semibold">V</span>
             </div>
             <div>
               <span className="font-serif font-medium text-foreground block">Panel Admin</span>
-              <span className="text-xs text-muted-foreground">Dra. María González</span>
+              <span className="text-xs text-muted-foreground">Lic. Valentina Ríos</span>
             </div>
           </div>
 
