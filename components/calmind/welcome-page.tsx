@@ -11,7 +11,7 @@ const logoUrl = "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-l
 
 export function WelcomePage() {
   const router = useRouter()
-  const { user, logout, isLoading } = useAuth()
+  const { user, logout, isLoading, isAdmin } = useAuth()
 
   if (isLoading) return <main className="flex min-h-screen items-center justify-center bg-[#f8f6f2] text-[#65727a]">Cargando tu espacio...</main>
   if (!user) { router.replace("/"); return null }
@@ -24,7 +24,7 @@ export function WelcomePage() {
             <span className="flex h-10 w-10 items-center justify-center overflow-hidden rounded-xl bg-[#6a8fa3]/15"><img src={logoUrl} alt="" className="h-[190px] w-[95px] max-w-none translate-y-[-35px]" /></span>
             <span className="font-serif text-xl text-[#334c5c]">CalmInd</span>
           </Link>
-          <div className="flex items-center gap-3"><span className="hidden text-sm text-[#65727a] sm:block">Hola, {user.name.split(" ")[0]}</span><Button variant="ghost" onClick={() => { logout(); router.push("/") }} className="text-[#65727a]">Cerrar sesión</Button></div>
+          <div className="flex items-center gap-3"><span className="hidden text-sm text-[#65727a] sm:block">Hola, {user.name.split(" ")[0]}</span>{isAdmin && <Button asChild variant="outline" className="hidden border-[#6a8fa3]/30 text-[#6a8fa3] sm:inline-flex"><Link href="/admin">Panel admin</Link></Button>}<Button variant="ghost" onClick={() => { logout(); router.push("/") }} className="text-[#65727a]">Cerrar sesión</Button></div>
         </div>
       </header>
 

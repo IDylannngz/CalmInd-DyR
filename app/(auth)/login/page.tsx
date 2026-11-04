@@ -60,15 +60,8 @@ export default function LoginPage() {
             </p>
           </div>
 
-          {/* Demo credentials */}
           <div className="p-4 bg-secondary/50 rounded-lg border border-border mb-6">
-            <p className="text-sm font-medium text-foreground mb-2">Credenciales de prueba:</p>
-            <p className="text-xs text-muted-foreground">
-              <strong>Usuario:</strong> juan@email.com / user123
-            </p>
-            <p className="text-xs text-muted-foreground">
-              <strong>Admin:</strong> admin@consultorio.com / admin123
-            </p>
+            <p className="text-sm text-muted-foreground">Usá una cuenta creada en Firebase Authentication. El acceso administrador está asociado a <strong>dgnzalez41@gmail.com</strong>.</p>
           </div>
 
           {/* Form */}

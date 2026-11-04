@@ -27,7 +27,8 @@ const ADMIN_EMAIL = "dgnzalez41@gmail.com"
 
 function friendlyError(error: unknown) {
   const code = error instanceof Error ? error.message : ""
-  if (code.includes("auth/invalid-credential")) return "Email o contraseña incorrectos."
+  if (code.includes("auth/invalid-credential") || code.includes("auth/user-not-found") || code.includes("auth/wrong-password")) return "Email o contraseña incorrectos. Verificá que la cuenta exista en Firebase Authentication."
+  if (code.includes("auth/operation-not-allowed")) return "El acceso con email y contraseña no está habilitado en Firebase Authentication."
   if (code.includes("auth/email-already-in-use")) return "Ya existe una cuenta con este email."
   if (code.includes("auth/weak-password")) return "La contraseña debe tener al menos 6 caracteres."
   if (code.includes("auth/invalid-email")) return "Ingresá un email válido."
@@ -50,8 +51,14 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [isLoading, setIsLoading] = useState(true)
 
   useEffect(() => onAuthStateChanged(firebaseAuth, async (firebaseUser) => {
-    setUser(firebaseUser ? await toAppUser(firebaseUser) : null)
-    setIsLoading(false)
+    try {
+      setUser(firebaseUser ? await toAppUser(firebaseUser) : null)
+    } catch (error) {
+      console.error("[v0] No se pudo cargar el perfil de Firebase:", error)
+      setUser(null)
+    } finally {
+      setIsLoading(false)
+    }
   }), [])
 
   const login = async (email: string, password: string) => {
