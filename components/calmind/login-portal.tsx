@@ -8,8 +8,6 @@ import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { useAuth } from "@/lib/auth-context"
-import { PricingSection } from "@/components/calmind/pricing-section"
-
 const logoUrl = "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-lNJBAt3vDLU88vEPj9HqbT3dHLTx4l.jpg"
 
 export function LoginPortal() {
@@ -24,7 +22,7 @@ export function LoginPortal() {
     event.preventDefault()
     setError("")
     const result = await login(email, password)
-    if (result.success) router.push("/dashboard")
+    if (result.success) router.push("/inicio")
     else setError(result.error || "No pudimos iniciar sesión.")
   }
 
@@ -66,7 +64,6 @@ export function LoginPortal() {
         </div>
       </section>
       </div>
-      <PricingSection />
     </main>
   )
 }
