@@ -8,8 +8,9 @@ import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { useAuth } from "@/lib/auth-context"
+import { PricingSection } from "@/components/calmind/pricing-section"
 
-const logoUrl = "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/CalmInd-wspYmmWQe8Uc9aUIwoNRjdzd8fHYeL.png"
+const logoUrl = "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-lNJBAt3vDLU88vEPj9HqbT3dHLTx4l.jpg"
 
 export function LoginPortal() {
   const router = useRouter()
@@ -28,12 +29,13 @@ export function LoginPortal() {
   }
 
   return (
-    <main className="min-h-screen bg-background lg:grid lg:grid-cols-[1.05fr_0.95fr]">
+    <main className="min-h-screen bg-background">
+      <div className="lg:grid lg:grid-cols-[1.05fr_0.95fr]">
       <section className="relative hidden overflow-hidden bg-[#8aabc0] px-10 py-12 text-white lg:flex lg:flex-col lg:justify-between xl:px-20">
         <div className="absolute -right-36 -top-36 h-96 w-96 rounded-full bg-[#d9d5e3]/50 blur-3xl" />
         <div className="absolute -bottom-32 -left-32 h-80 w-80 rounded-full bg-white/20 blur-3xl" />
         <div className="relative z-10">
-          <img src={logoUrl} alt="CalmInd Psicología" className="h-auto w-[280px] object-contain brightness-0 invert" />
+          <div className="h-32 w-[300px] overflow-hidden rounded-xl"><img src={logoUrl} alt="CalmInd Psicología" className="h-[600px] w-[300px] max-w-none translate-y-[-55px] object-cover object-[center_top]" /></div>
           <p className="mt-10 max-w-lg font-serif text-5xl leading-tight tracking-tight xl:text-6xl">Encontrá tu equilibrio.</p>
           <p className="mt-6 max-w-md text-lg leading-relaxed text-white/85">Un espacio profesional, humano y confidencial para acompañarte en cada etapa.</p>
         </div>
@@ -47,7 +49,7 @@ export function LoginPortal() {
 
       <section className="flex min-h-screen items-center justify-center px-6 py-10 sm:px-10">
         <div className="w-full max-w-md">
-          <img src={logoUrl} alt="CalmInd Psicología" className="mx-auto mb-10 h-auto w-[210px] lg:hidden" />
+          <div className="mx-auto mb-10 h-24 w-[220px] overflow-hidden rounded-xl lg:hidden"><img src={logoUrl} alt="CalmInd Psicología" className="h-[440px] w-[220px] max-w-none translate-y-[-40px] object-cover object-[center_top]" /></div>
           <div className="mb-8">
             <p className="mb-3 text-sm font-semibold uppercase tracking-[0.22em] text-primary">Portal de pacientes</p>
             <h1 className="font-serif text-4xl tracking-tight text-foreground">Iniciá sesión</h1>
@@ -63,6 +65,8 @@ export function LoginPortal() {
           <p className="mt-10 text-center text-xs leading-relaxed text-muted-foreground">Al ingresar aceptás nuestras condiciones de uso y política de privacidad.</p>
         </div>
       </section>
+      </div>
+      <PricingSection />
     </main>
   )
 }

@@ -26,6 +26,10 @@ export const metadata: Metadata = {
     description: 'Un espacio profesional, humano y confidencial para acompañarte en cada etapa.',
     type: 'website',
   },
+  icons: {
+    icon: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-lNJBAt3vDLU88vEPj9HqbT3dHLTx4l.jpg',
+    shortcut: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-lNJBAt3vDLU88vEPj9HqbT3dHLTx4l.jpg',
+  },
 }
 
 export const viewport = {
