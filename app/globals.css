@@ -10,20 +10,20 @@
 
 :root {
   /* CalmInd: celeste pizarra, lavanda y blanco neblina */
-  --background: oklch(0.985 0.008 220);
-  --foreground: oklch(0.29 0.025 245);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.29 0.025 245);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.29 0.025 245);
-  --primary: oklch(0.68 0.075 225);
-  --primary-foreground: oklch(0.98 0.01 220);
-  --secondary: oklch(0.89 0.045 300);
-  --secondary-foreground: oklch(0.32 0.03 260);
-  --muted: oklch(0.95 0.012 220);
-  --muted-foreground: oklch(0.48 0.025 245);
-  --accent: oklch(0.91 0.04 300);
-  --accent-foreground: oklch(0.35 0.04 280);
+  --background: #f8f6f2;
+  --foreground: #334c5c;
+  --card: #ffffff;
+  --card-foreground: #334c5c;
+  --popover: #ffffff;
+  --popover-foreground: #334c5c;
+  --primary: #6a8fa3;
+  --primary-foreground: #ffffff;
+  --secondary: #d4c5b0;
+  --secondary-foreground: #5d4d3d;
+  --muted: #f1efeb;
+  --muted-foreground: #65727a;
+  --accent: #e9dfd2;
+  --accent-foreground: #5d4d3d;
   
   /* Destructive - rojo rosado suave */
   --destructive: oklch(0.6 0.15 20);
@@ -32,7 +32,7 @@
   /* Borders */
   --border: oklch(0.88 0.015 80);
   --input: oklch(0.92 0.01 80);
-  --ring: oklch(0.55 0.08 145);
+  --ring: #6a8fa3;
   
   /* Charts */
   --chart-1: oklch(0.55 0.08 145);
