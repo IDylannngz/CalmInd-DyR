@@ -9,6 +9,13 @@ import { getSlotId } from "@/lib/booking"
 const AppointmentsContext = createContext(undefined)
 const SLOT_TAKEN = "slot-taken"
 const GENERIC_BOOKING_ERROR = "No pudimos guardar el turno. Intentá nuevamente."
+const PERMISSION_BOOKING_ERROR = "Firestore no permite guardar el turno. Revisá que las reglas de firestore.rules estén publicadas en Firebase."
+
+function getBookingError(error) {
+  if (error.message === SLOT_TAKEN) return "Este horario ya fue reservado por otro paciente."
+  if (error.code === "permission-denied") return PERMISSION_BOOKING_ERROR
+  return GENERIC_BOOKING_ERROR
+}
 
 function toRecords(snapshot) {
   return snapshot.docs.map((item) => {
@@ -25,14 +32,22 @@ export function AppointmentsProvider({ children }) {
 
   useEffect(() => {
     if (!userId) return undefined
-    return onSnapshot(collection(firestore, "slots"), (snapshot) => setSlots(toRecords(snapshot)))
+    return onSnapshot(
+      collection(firestore, "slots"),
+      (snapshot) => setSlots(toRecords(snapshot)),
+      (error) => console.error("No se pudieron leer los horarios:", error),
+    )
   }, [userId])
 
   useEffect(() => {
     if (!userId) return undefined
     const appointmentsRef = collection(firestore, "appointments")
     const source = isAdmin ? appointmentsRef : query(appointmentsRef, where("userId", "==", userId))
-    return onSnapshot(source, (snapshot) => setAppointments(toRecords(snapshot)))
+    return onSnapshot(
+      source,
+      (snapshot) => setAppointments(toRecords(snapshot)),
+      (error) => console.error("No se pudieron leer los turnos:", error),
+    )
   }, [userId, isAdmin])
 
   const slotsById = useMemo(() => new Map(slots.map((slot) => [slot.id, slot])), [slots])
@@ -69,8 +84,8 @@ export function AppointmentsProvider({ children }) {
       })
       return { success: true }
     } catch (error) {
-      const message = error.message === SLOT_TAKEN ? "Este horario ya fue reservado por otro paciente." : GENERIC_BOOKING_ERROR
-      return { success: false, error: message }
+      console.error("No se pudo guardar el turno:", error)
+      return { success: false, error: getBookingError(error) }
     }
   }
 
